@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Adroit | Pulses & Grains</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+      };
+    </script>
+    <!-- ✅ Correct Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <style>
+      /* Hero background slideshow */
+      .slideshow {
+        position: absolute;
+        inset: 0;
+        z-index: 0;
+        background-size: cover;
+        background-position: center;
+        transition: background-image 1.5s ease-in-out;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-gray-100 transition-colors duration-500">
+    <!-- Navbar -->
+    <nav
+      class="fixed w-full z-50 bg-gradient-to-r from-emerald-700 via-teal-600 to-indigo-700 shadow-lg">
+      <div
+        class="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between">
+        <!-- Logo -->
+        <div class="flex items-center space-x-2">
+          <img src="images/logo.svg" alt="Adroit" class="h-10 w-auto" />
+          <span class="text-white font-extrabold text-2xl tracking-wide"></span>
+        </div>
+
+        <!-- Menu -->
+        <ul class="hidden md:flex space-x-8 text-white font-medium">
+          <li>
+            <a href="#" class="hover:text-amber-300 transition"
+              ><i class="fas fa-info-circle"></i> About Us</a
+            >
+          </li>
+          <li>
+            <a href="#" class="hover:text-amber-300 transition"
+              ><i class="fas fa-box-open"></i> Products</a
+            >
+          </li>
+          <li>
+            <a href="#" class="hover:text-amber-300 transition"
+              ><i class="fas fa-industry"></i> Operations</a
+            >
+          </li>
+          <li>
+            <a href="#" class="hover:text-amber-300 transition"
+              ><i class="fas fa-globe"></i> Worldwide Network</a
+            >
+          </li>
+          <li>
+            <a href="#" class="hover:text-amber-300 transition"
+              ><i class="fas fa-briefcase"></i> Careers</a
+            >
+          </li>
+          <li>
+            <a href="#" class="hover:text-amber-300 transition"
+              ><i class="fas fa-handshake"></i> Investors</a
+            >
+          </li>
+          <li>
+            <a href="#" class="hover:text-amber-300 transition"
+              ><i class="fas fa-leaf"></i> Green Capital</a
+            >
+          </li>
+        </ul>
+
+        <!-- Right Side -->
+        <div class="flex items-center space-x-4">
+          <!-- Dark/Light Mode Toggle -->
+          <button
+            id="themeToggle"
+            class="text-white text-xl focus:outline-none hover:text-amber-300 transition">
+            <i id="themeIcon" class="fas fa-moon"></i>
+          </button>
+
+          <!-- Contact Button -->
+          <a
+            href="#"
+            class="hidden md:inline-block bg-gradient-to-r from-amber-300 to-orange-500 text-gray-900 font-semibold px-5 py-2 rounded-full shadow-md hover:scale-105 hover:shadow-lg transition">
+            <i class="fas fa-envelope"></i> Contact
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section
+      class="relative h-screen flex items-center justify-center text-center overflow-hidden">
+      <div id="slideshow" class="slideshow opacity-30"></div>
+
+      <div class="relative z-10 max-w-3xl px-6">
+        <img src="images/logo.webp" alt="Adroit" class="mx-auto w-25 mb-4" />
+        <h1 class="text-4xl md:text-6xl font-extrabold leading-tight">
+          <span
+            class="bg-clip-text text-transparent bg-gradient-to-r from-orange-600 to-green-700 dark:from-yellow-400 dark:to-green-400">
+            Pulses • Grains • Food Ingredients
+          </span>
+        </h1>
+        <p class="mt-4 text-lg md:text-xl font-medium">
+          Integrated Agri Processing & Distribution Company
+        </p>
+        <div class="mt-6">
+          <a
+            href="#products"
+            class="bg-gradient-to-r from-green-600 to-amber-500 text-white font-bold px-6 py-3 rounded-full shadow-md hover:scale-105 hover:shadow-xl transition">
+            <i class="fas fa-shopping-basket"></i> Explore Products
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="max-w-7xl mx-auto px-6 py-16 grid md:grid-cols-3 gap-10">
+      <div
+        class="bg-white dark:bg-gray-800 rounded-2xl shadow-lg p-8 hover:scale-105 transition transform">
+        <h3 class="text-2xl font-bold text-green-700 dark:text-green-400 mb-4">
+          <i class="fas fa-network-wired"></i> Global Network
+        </h3>
+        <p class="text-gray-600 dark:text-gray-300">
+          Sourcing and distributing across multiple countries with trusted
+          partners.
+        </p>
+      </div>
+      <div
+        class="bg-white dark:bg-gray-800 rounded-2xl shadow-lg p-8 hover:scale-105 transition transform">
+        <h3
+          class="text-2xl font-bold text-orange-600 dark:text-yellow-400 mb-4">
+          <i class="fas fa-seedling"></i> Sustainable Farming
+        </h3>
+        <p class="text-gray-600 dark:text-gray-300">
+          We promote eco-friendly practices and sustainable growth.
+        </p>
+      </div>
+      <div
+        class="bg-white dark:bg-gray-800 rounded-2xl shadow-lg p-8 hover:scale-105 transition transform">
+        <h3
+          class="text-2xl font-bold text-yellow-600 dark:text-orange-400 mb-4">
+          <i class="fas fa-truck-loading"></i> Reliable Supply
+        </h3>
+        <p class="text-gray-600 dark:text-gray-300">
+          Ensuring consistent quality and timely distribution worldwide.
+        </p>
+      </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section
+      id="about"
+      class="relative py-24 bg-gradient-to-br from-amber-50 via-white to-green-50 dark:from-gray-900 dark:via-gray-950 dark:to-gray-900 overflow-hidden">
+      <div
+        class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center relative z-10">
+        <!-- Left Side Content -->
+        <div class="relative space-y-8">
+          <!-- Decorative floating gradient blob -->
+          <div
+            class="absolute -top-12 -left-12 w-40 h-40 bg-gradient-to-tr from-orange-400 to-green-500 rounded-full blur-3xl opacity-20"></div>
+
+          <h2
+            class="text-5xl md:text-6xl font-extrabold leading-tight drop-shadow-xl relative z-10">
+            <span
+              class="bg-clip-text text-transparent bg-gradient-to-r from-green-700 via-amber-600 to-orange-700 dark:from-green-300 dark:via-amber-400 dark:to-orange-300">
+              About Us
+            </span>
+          </h2>
+          <h3
+            class="text-2xl font-bold text-green-700 dark:text-green-400 relative z-10">
+            Adroit Overseas
+          </h3>
+
+          <!-- Text content in glassmorphic card -->
+          <div
+            class="bg-white/70 dark:bg-gray-800/70 backdrop-blur-xl border border-white/30 dark:border-gray-700 rounded-2xl shadow-2xl p-6 space-y-4 relative z-10 transform hover:scale-[1.02] transition duration-500">
+            <p class="text-gray-700 dark:text-gray-300 leading-relaxed">
+              Adroit Overseas is an Integrated Agri Processing Company with a
+              global footprint. We specialize in processing and supplying
+              pulses, grains, food & feed ingredients, and oil seeds to a
+              diverse customer base spanning more than 30 countries.
+            </p>
+            <p class="text-gray-600 dark:text-gray-400">
+              Our processing facilities and large farmer base enable us to have
+              a steady supply of high-quality crops to ship around the world.
+              Our end-to-end distribution network and supply pipeline are
+              designed to ensure smooth handling of high-volume products in a
+              timely and efficient manner.
+            </p>
+            <p class="text-gray-600 dark:text-gray-400">
+              With end-to-end product traceability, we ensure to supply best
+              quality products to our customers. Customer satisfaction is always
+              our first priority. To ensure safety and quality, our fully
+              automated plants are designed to minimize human touch.
+            </p>
+            <p class="text-gray-600 dark:text-gray-400">
+              Adroit is deeply committed towards execution of its contracts and
+              obligations. With over 100+ experienced professionals, we deliver
+              top-quality products and excellent service worldwide.
+            </p>
+            <p class="text-gray-600 dark:text-gray-400">
+              With our unmatched reach, facilities, and long-standing farmer
+              partnerships, we ensure only the best products and services reach
+              our customers.
+            </p>
+          </div>
+        </div>
+
+        <!-- Right Side 3D Truck + Packets -->
+        <div class="relative flex flex-col items-center justify-center group">
+          <!-- Glowing platform -->
+          <div
+            class="absolute bottom-0 w-80 h-24 bg-gradient-to-r from-green-400 via-amber-400 to-orange-500 rounded-full blur-3xl opacity-40"></div>
+
+          <!-- Truck image -->
+          <div
+            class="relative z-20 transform hover:scale-105 hover:-rotate-1 transition duration-700">
+            <img
+              src="images/truck-grains.webp"
+              alt="Truck and Grains"
+              class="drop-shadow-2xl" />
+          </div>
+
+          <!-- Grain Packets arranged in 3D -->
+          <div class="flex space-x-4 mt-8 relative z-20">
+            <img
+              src="images/packet1.webp"
+              alt="Grain Packet 1"
+              class="w-28 md:w-32 rounded-xl shadow-xl transform hover:-rotate-6 hover:scale-110 transition duration-500" />
+            <img
+              src="images/packet2.webp"
+              alt="Grain Packet 2"
+              class="w-28 md:w-32 rounded-xl shadow-xl transform hover:rotate-3 hover:scale-110 transition duration-500" />
+            <img
+              src="images/packet3.webp"
+              alt="Grain Packet 3"
+              class="w-28 md:w-32 rounded-xl shadow-xl transform hover:-rotate-3 hover:scale-110 transition duration-500" />
+            <img
+              src="images/packet4.webp"
+              alt="Grain Packet 3"
+              class="w-28 md:w-32 rounded-xl shadow-xl transform hover:-rotate-3 hover:scale-110 transition duration-500" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Background decorative grains/icons -->
+      <div class="absolute inset-0 pointer-events-none overflow-hidden">
+        <img
+          src="images/grain-icon1.png"
+          class="absolute top-16 left-20 w-10 opacity-10 animate-bounce-slow"
+          alt="" />
+        <img
+          src="images/grain-icon2.png"
+          class="absolute bottom-24 right-28 w-12 opacity-10 animate-pulse"
+          alt="" />
+      </div>
+    </section>
+
+    <!-- Custom Animations -->
+    <style>
+      @keyframes bounce-slow {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-12px);
+        }
+      }
+      .animate-bounce-slow {
+        animation: bounce-slow 6s infinite;
+      }
+    </style>
+
+    <!-- Stats Section -->
+    <section
+      class="relative py-24 bg-gradient-to-r from-green-50 via-amber-50 to-orange-50 dark:from-gray-900 dark:via-gray-800 dark:to-gray-900">
+      <div class="max-w-7xl mx-auto px-6">
+        <!-- Section Heading -->
+        <h2
+          class="text-4xl md:text-5xl font-extrabold text-center mb-16 text-transparent bg-clip-text bg-gradient-to-r from-green-700 via-amber-600 to-orange-700 dark:from-green-300 dark:via-amber-400 dark:to-orange-300">
+          Our Global Presence
+        </h2>
+
+        <!-- Stats Grid -->
+        <div
+          class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-12 text-center">
+          <!-- Stat Card -->
+          <div
+            class="group relative bg-white dark:bg-gray-800 rounded-2xl shadow-lg p-8 overflow-hidden transform hover:-translate-y-3 transition duration-500">
+            <!-- Decorative Glow -->
+            <div
+              class="absolute inset-0 bg-gradient-to-r from-green-400 to-amber-400 opacity-10 blur-2xl"></div>
+            <h3
+              class="text-5xl font-extrabold text-green-600 dark:text-green-400 mb-2 counter"
+              data-target="270000">
+              0
+            </h3>
+            <p
+              class="uppercase text-gray-600 dark:text-gray-300 font-semibold tracking-wide">
+              MT Annual Volume
+            </p>
+          </div>
+
+          <!-- Stat Card -->
+          <div
+            class="group relative bg-white dark:bg-gray-800 rounded-2xl shadow-lg p-8 overflow-hidden transform hover:-translate-y-3 transition duration-500">
+            <div
+              class="absolute inset-0 bg-gradient-to-r from-amber-400 to-yellow-400 opacity-10 blur-2xl"></div>
+            <h3
+              class="text-5xl font-extrabold text-amber-600 dark:text-amber-400 mb-2 counter"
+              data-target="100">
+              0
+            </h3>
+            <p
+              class="uppercase text-gray-600 dark:text-gray-300 font-semibold tracking-wide">
+              High Quality Products
+            </p>
+          </div>
+
+          <!-- Stat Card -->
+          <div
+            class="group relative bg-white dark:bg-gray-800 rounded-2xl shadow-lg p-8 overflow-hidden transform hover:-translate-y-3 transition duration-500">
+            <div
+              class="absolute inset-0 bg-gradient-to-r from-orange-400 to-red-400 opacity-10 blur-2xl"></div>
+            <h3
+              class="text-5xl font-extrabold text-orange-600 dark:text-orange-400 mb-2 counter"
+              data-target="15">
+              0
+            </h3>
+            <p
+              class="uppercase text-gray-600 dark:text-gray-300 font-semibold tracking-wide">
+              Offices Worldwide
+            </p>
+          </div>
+
+          <!-- Stat Card -->
+          <div
+            class="group relative bg-white dark:bg-gray-800 rounded-2xl shadow-lg p-8 overflow-hidden transform hover:-translate-y-3 transition duration-500">
+            <div
+              class="absolute inset-0 bg-gradient-to-r from-teal-400 to-blue-400 opacity-10 blur-2xl"></div>
+            <h3
+              class="text-5xl font-extrabold text-teal-600 dark:text-teal-400 mb-2 counter"
+              data-target="100">
+              0
+            </h3>
+            <p
+              class="uppercase text-gray-600 dark:text-gray-300 font-semibold tracking-wide">
+              Team Members
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Counter Animation Script -->
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const counters = document.querySelectorAll(".counter");
+        counters.forEach((counter) => {
+          const updateCount = () => {
+            const target = +counter.getAttribute("data-target");
+            const count = +counter.innerText.replace(/,/g, "");
+            const increment = target / 200; // speed factor
+            if (count < target) {
+              counter.innerText = Math.ceil(count + increment).toLocaleString();
+              setTimeout(updateCount, 20);
+            } else {
+              counter.innerText = target.toLocaleString();
+            }
+          };
+          updateCount();
+        });
+      });
+    </script>
+
+    <!-- Products Section -->
+    <section
+      id="products"
+      class="relative py-24 bg-gradient-to-br from-green-50 via-amber-50 to-orange-50 dark:from-gray-900 dark:via-gray-800 dark:to-gray-900">
+      <div class="max-w-7xl mx-auto px-6 text-center relative z-10">
+        <!-- Decorative gradient circles -->
+        <div
+          class="absolute -top-16 -left-16 w-48 h-48 bg-gradient-to-r from-green-400 to-amber-400 rounded-full blur-3xl opacity-30"></div>
+        <div
+          class="absolute -bottom-16 -right-16 w-56 h-56 bg-gradient-to-r from-orange-400 to-red-400 rounded-full blur-3xl opacity-30"></div>
+
+        <!-- Section Heading -->
+        <h2
+          class="text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-green-700 via-amber-600 to-orange-700 dark:from-green-300 dark:via-amber-400 dark:to-orange-300 mb-10 drop-shadow-lg">
+          Our Products
+        </h2>
+
+        <!-- Categories -->
+        <div class="flex justify-center flex-wrap gap-4 mb-14">
+          <button
+            class="px-6 py-2 rounded-full bg-gradient-to-r from-green-600 to-green-400 text-white font-semibold shadow-md hover:scale-105 transition">
+            Pulses
+          </button>
+          <button
+            class="px-6 py-2 rounded-full bg-gradient-to-r from-amber-600 to-yellow-400 text-white font-semibold shadow-md hover:scale-105 transition">
+            Grains
+          </button>
+          <button
+            class="px-6 py-2 rounded-full bg-gradient-to-r from-orange-600 to-red-400 text-white font-semibold shadow-md hover:scale-105 transition">
+            Oil Seeds
+          </button>
+          <button
+            class="px-6 py-2 rounded-full bg-gradient-to-r from-teal-600 to-blue-400 text-white font-semibold shadow-md hover:scale-105 transition">
+            Animal Feeds
+          </button>
+        </div>
+
+        <!-- Carousel Wrapper -->
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper">
+            <!-- Product Card -->
+            <div class="swiper-slide">
+              <div
+                class="group rounded-2xl shadow-lg p-6 bg-white/10 dark:bg-gray-700/30 backdrop-blur-lg border border-white/20 dark:border-gray-700 hover:border-white/40 dark:hover:border-gray-500 transform hover:-translate-y-3 hover:shadow-2xl transition duration-500">
+                <div class="w-28 h-28 mx-auto mb-4">
+                  <img
+                    src="images/red-kidney-beans.WEBP"
+                    alt="Kidney Beans"
+                    class="w-full h-full object-contain group-hover:scale-110 transition duration-500" />
+                </div>
+                <h4
+                  class="font-bold text-lg text-gray-900 dark:text-gray-100 drop-shadow-sm">
+                  Kidney Beans
+                </h4>
+              </div>
+            </div>
+
+            <!-- Product Card -->
+            <div class="swiper-slide">
+              <div
+                class="group rounded-2xl shadow-lg p-6 bg-white/10 dark:bg-gray-700/30 backdrop-blur-lg border border-white/20 dark:border-gray-700 hover:border-white/40 dark:hover:border-gray-500 transform hover:-translate-y-3 hover:shadow-2xl transition duration-500">
+                <div class="w-28 h-28 mx-auto mb-4">
+                  <img
+                    src="images/black_beans.webp"
+                    alt="Black Beans"
+                    class="w-full h-full object-contain group-hover:scale-110 transition duration-500" />
+                </div>
+                <h4
+                  class="font-bold text-lg text-gray-900 dark:text-gray-100 drop-shadow-sm">
+                  Black Beans
+                </h4>
+              </div>
+            </div>
+
+            <!-- Product Card -->
+            <div class="swiper-slide">
+              <div
+                class="group rounded-2xl shadow-lg p-6 bg-white/10 dark:bg-gray-700/30 backdrop-blur-lg border border-white/20 dark:border-gray-700 hover:border-white/40 dark:hover:border-gray-500 transform hover:-translate-y-3 hover:shadow-2xl transition duration-500">
+                <div class="w-28 h-28 mx-auto mb-4">
+                  <img
+                    src="images/cranberry_beans.webp"
+                    alt="Cranberry Beans"
+                    class="w-full h-full object-contain group-hover:scale-110 transition duration-500" />
+                </div>
+                <h4
+                  class="font-bold text-lg text-gray-900 dark:text-gray-100 drop-shadow-sm">
+                  Cranberry Beans
+                </h4>
+              </div>
+            </div>
+
+            <!-- Product Card -->
+            <div class="swiper-slide">
+              <div
+                class="group rounded-2xl shadow-lg p-6 bg-white/10 dark:bg-gray-700/30 backdrop-blur-lg border border-white/20 dark:border-gray-700 hover:border-white/40 dark:hover:border-gray-500 transform hover:-translate-y-3 hover:shadow-2xl transition duration-500">
+                <div class="w-28 h-28 mx-auto mb-4">
+                  <img
+                    src="images/pinto_beans.webp"
+                    alt="Pinto Beans"
+                    class="w-full h-full object-contain group-hover:scale-110 transition duration-500" />
+                </div>
+                <h4
+                  class="font-bold text-lg text-gray-900 dark:text-gray-100 drop-shadow-sm">
+                  Pinto Beans
+                </h4>
+              </div>
+            </div>
+
+            <!-- Product Card -->
+            <div class="swiper-slide">
+              <div
+                class="group rounded-2xl shadow-lg p-6 bg-white/10 dark:bg-gray-700/30 backdrop-blur-lg border border-white/20 dark:border-gray-700 hover:border-white/40 dark:hover:border-gray-500 transform hover:-translate-y-3 hover:shadow-2xl transition duration-500">
+                <div class="w-28 h-28 mx-auto mb-4">
+                  <img
+                    src="images/great_northern_beans.webp"
+                    alt="Great Northern Beans"
+                    class="w-full h-full object-contain group-hover:scale-110 transition duration-500" />
+                </div>
+                <h4
+                  class="font-bold text-lg text-gray-900 dark:text-gray-100 drop-shadow-sm">
+                  Great Northern Beans
+                </h4>
+              </div>
+            </div>
+          </div>
+
+          <!-- Carousel Navigation -->
+          <div class="swiper-pagination mt-8"></div>
+          <div class="swiper-button-next"></div>
+          <div class="swiper-button-prev"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SwiperJS CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script>
+      var swiper = new Swiper(".mySwiper", {
+        slidesPerView: 1,
+        spaceBetween: 20,
+        loop: true,
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+        autoplay: {
+          delay: 2500,
+          disableOnInteraction: false,
+        },
+        breakpoints: {
+          640: { slidesPerView: 2 },
+          768: { slidesPerView: 3 },
+          1024: { slidesPerView: 4 },
+        },
+      });
+    </script>
+
+    <!-- Product Details Section -->
+    <section
+      class="relative py-24 bg-gradient-to-br from-white via-emerald-50 to-green-100 dark:from-gray-900 dark:via-gray-800 dark:to-gray-900 overflow-hidden">
+      <div
+        class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center relative z-10">
+        <div class="flex justify-center">
+          <div class="relative group">
+            <div
+              class="absolute -inset-6 bg-gradient-to-tr from-green-400 via-amber-400 to-orange-500 rounded-full blur-3xl opacity-30 group-hover:opacity-50 transition duration-700"></div>
+            <img
+              src="images/red-kidney-beans.webp"
+              alt="Dark Red Kidney Beans"
+              class="relative w-80 md:w-96 drop-shadow-2xl animate-bounce-slow" />
+          </div>
+        </div>
+        <div
+          class="relative bg-white dark:bg-gray-800 rounded-3xl shadow-2xl border border-green-200 dark:border-green-700 p-10 hover:shadow-emerald-200/30 dark:hover:shadow-emerald-400/20 transition duration-500">
+          <div
+            class="absolute -top-4 left-10 w-12 h-1 bg-gradient-to-r from-green-600 to-amber-500 rounded-full"></div>
+          <h2
+            class="text-4xl md:text-5xl font-extrabold text-green-700 dark:text-green-400 mb-4">
+            Dark Red Kidney Beans
+          </h2>
+          <p class="text-gray-700 dark:text-gray-300 leading-relaxed mb-6">
+            Canada’s weather is optimal for pulse growth — long sunny days in
+            the summer and favorable soil conditions make for excellent
+            production. Cold winters protect pulses from insects and preserve
+            product quality for storage. High in complex carbs, protein, and
+            fiber, low in fat and sodium — kidney beans are the ultimate
+            superfood!
+          </p>
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-6 mt-6">
+            <div class="flex items-center space-x-3">
+              <div
+                class="bg-green-100 dark:bg-green-700 p-3 rounded-full text-green-700 dark:text-green-300">
+                <i class="fas fa-drumstick-bite"></i>
+              </div>
+              <span class="font-semibold text-green-700 dark:text-green-300"
+                >Protein</span
+              >
+            </div>
+            <div class="flex items-center space-x-3">
+              <div
+                class="bg-green-100 dark:bg-green-700 p-3 rounded-full text-green-700 dark:text-green-300">
+                <i class="fas fa-seedling"></i>
+              </div>
+              <span class="font-semibold text-green-700 dark:text-green-300"
+                >Fiber</span
+              >
+            </div>
+            <div class="flex items-center space-x-3">
+              <div
+                class="bg-green-100 dark:bg-green-700 p-3 rounded-full text-green-700 dark:text-green-300">
+                <i class="fas fa-dna"></i>
+              </div>
+              <span class="font-semibold text-green-700 dark:text-green-300"
+                >Folate – B9</span
+              >
+            </div>
+            <div class="flex items-center space-x-3">
+              <div
+                class="bg-green-100 dark:bg-green-700 p-3 rounded-full text-green-700 dark:text-green-300">
+                <i class="fas fa-bolt"></i>
+              </div>
+              <span class="font-semibold text-green-700 dark:text-green-300"
+                >Potassium</span
+              >
+            </div>
+            <div class="flex items-center space-x-3">
+              <div
+                class="bg-green-100 dark:bg-green-700 p-3 rounded-full text-green-700 dark:text-green-300">
+                <i class="fas fa-magnet"></i>
+              </div>
+              <span class="font-semibold text-green-700 dark:text-green-300"
+                >Iron</span
+              >
+            </div>
+            <div class="flex items-center space-x-3">
+              <div
+                class="bg-green-100 dark:bg-green-700 p-3 rounded-full text-green-700 dark:text-green-300">
+                <i class="fas fa-atom"></i>
+              </div>
+              <span class="font-semibold text-green-700 dark:text-green-300"
+                >Manganese</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="absolute inset-0 opacity-10 bg-[url('images/grain-pattern.png')] bg-cover bg-center"></div>
+    </section>
+
+    <style>
+      @keyframes bounce-slow {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-12px);
+        }
+      }
+      .animate-bounce-slow {
+        animation: bounce-slow 6s infinite ease-in-out;
+      }
+    </style>
+
+    <section
+      class="py-20 bg-gradient-to-b from-white via-green-50 to-emerald-50 dark:from-gray-900 dark:via-gray-800 dark:to-gray-900 relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-6">
+        <h2
+          class="text-4xl md:text-5xl font-extrabold text-green-700 dark:text-green-400 text-center mb-16">
+          Our Operations
+        </h2>
+        <div
+          class="grid sm:grid-cols-2 lg:grid-cols-3 gap-12 place-items-center">
+          <!-- Hexagon Card 1 -->
+          <div
+            class="relative group w-64 h-64 clip-hexagon shadow-xl overflow-hidden transform hover:scale-110 transition-all duration-500 opacity-0 animate-fadeInUp delay-100">
+            <img
+              src="images/neville.webp"
+              alt="Neville"
+              class="w-full h-full object-cover group-hover:brightness-75 transition duration-500" />
+            <div class="absolute inset-0 flex items-center justify-center">
+              <span
+                class="text-white font-bold text-lg bg-green-700/80 px-4 py-2 rounded-xl opacity-0 group-hover:opacity-100 transition duration-500">
+                Neville, Canada
+              </span>
+            </div>
+          </div>
+
+          <!-- Hexagon Card 2 -->
+          <div
+            class="relative group w-64 h-64 clip-hexagon shadow-xl overflow-hidden transform hover:scale-110 transition-all duration-500 opacity-0 animate-fadeInUp delay-200">
+            <img
+              src="images/runciman.webp"
+              alt="Runciman"
+              class="w-full h-full object-cover group-hover:brightness-75 transition duration-500" />
+            <div class="absolute inset-0 flex items-center justify-center">
+              <span
+                class="text-white font-bold text-lg bg-green-700/80 px-4 py-2 rounded-xl opacity-0 group-hover:opacity-100 transition duration-500">
+                Runciman, Canada
+              </span>
+            </div>
+          </div>
+
+          <!-- Hexagon Card 3 -->
+          <div
+            class="relative group w-64 h-64 clip-hexagon shadow-xl overflow-hidden transform hover:scale-110 transition-all duration-500 opacity-0 animate-fadeInUp delay-300">
+            <img
+              src="images/vanguard.webp"
+              alt="Vanguard"
+              class="w-full h-full object-cover group-hover:brightness-75 transition duration-500" />
+            <div class="absolute inset-0 flex items-center justify-center">
+              <span
+                class="text-white font-bold text-lg bg-green-700/80 px-4 py-2 rounded-xl opacity-0 group-hover:opacity-100 transition duration-500">
+                Vanguard, Canada
+              </span>
+            </div>
+          </div>
+
+          <!-- Hexagon Card 4 -->
+          <div
+            class="relative group w-64 h-64 clip-hexagon overflow-hidden shadow-xl transform hover:scale-110 transition-all duration-500 opacity-0 animate-fadeInUp delay-400">
+            <img
+              src="images/shaunavon.webp"
+              alt="Shaunavon"
+              class="w-full h-full object-cover group-hover:brightness-75 transition duration-500" />
+            <div class="absolute inset-0 flex items-center justify-center">
+              <span
+                class="text-white font-bold text-lg bg-green-700/80 px-4 py-2 rounded-xl opacity-0 group-hover:opacity-100 transition duration-500">
+                Shaunavon, Canada
+              </span>
+            </div>
+          </div>
+
+          <!-- Hexagon Card 5 -->
+          <div
+            class="relative group w-64 h-64 clip-hexagon overflow-hidden shadow-xl transform hover:scale-110 transition-all duration-500 opacity-0 animate-fadeInUp delay-500">
+            <img
+              src="images/pambrun.webp"
+              alt="Pambrun"
+              class="w-full h-full object-cover group-hover:brightness-75 transition duration-500" />
+            <div class="absolute inset-0 flex items-center justify-center">
+              <span
+                class="text-white font-bold text-lg bg-green-700/80 px-4 py-2 rounded-xl opacity-0 group-hover:opacity-100 transition duration-500">
+                Pambrun, Canada
+              </span>
+            </div>
+          </div>
+
+          <!-- Hexagon Card 6 -->
+          <div
+            class="relative group w-64 h-64 clip-hexagon overflow-hidden shadow-xl transform hover:scale-110 transition-all duration-500 opacity-0 animate-fadeInUp delay-600">
+            <img
+              src="images/brooksby.webp"
+              alt="Brooksby"
+              class="w-full h-full object-cover group-hover:brightness-75 transition duration-500" />
+            <div class="absolute inset-0 flex items-center justify-center">
+              <span
+                class="text-white font-bold text-lg bg-green-700/80 px-4 py-2 rounded-xl opacity-0 group-hover:opacity-100 transition duration-500">
+                Brooksby, Canada
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <style>
+      .clip-hexagon {
+        clip-path: polygon(
+          25% 0%,
+          75% 0%,
+          100% 50%,
+          75% 100%,
+          25% 100%,
+          0% 50%
+        );
+      }
+      @keyframes fadeInUp {
+        0% {
+          opacity: 0;
+          transform: translateY(40px);
+        }
+        100% {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .animate-fadeInUp {
+        animation: fadeInUp 0.8s ease forwards;
+      }
+      .delay-100 {
+        animation-delay: 0.1s;
+      }
+      .delay-200 {
+        animation-delay: 0.2s;
+      }
+      .delay-300 {
+        animation-delay: 0.3s;
+      }
+      .delay-400 {
+        animation-delay: 0.4s;
+      }
+      .delay-500 {
+        animation-delay: 0.5s;
+      }
+      .delay-600 {
+        animation-delay: 0.6s;
+      }
+    </style>
+
+    <section class="bg-white dark:bg-gray-900 py-16">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="relative shadow-2xl rounded-2xl overflow-hidden">
+          <video class="w-full h-[400px] object-cover" controls>
+            <source src="images/nevile_plant_video.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <footer
+      class="bg-gradient-to-b from-green-50 to-emerald-100 dark:from-gray-900 dark:to-gray-800 py-16">
+      <div class="max-w-7xl mx-auto px-6">
+        <div
+          class="flex flex-wrap justify-center gap-8 mb-12 text-gray-700 dark:text-gray-300 font-medium text-lg">
+          <a
+            href="#"
+            class="hover:text-green-700 dark:hover:text-green-400 transition"
+            >About Us</a
+          >
+          <a
+            href="#"
+            class="hover:text-green-700 dark:hover:text-green-400 transition"
+            >Products</a
+          >
+          <a
+            href="#"
+            class="hover:text-green-700 dark:hover:text-green-400 transition"
+            >Operations</a
+          >
+          <a
+            href="#"
+            class="hover:text-green-700 dark:hover:text-green-400 transition"
+            >Worldwide Network</a
+          >
+          <a
+            href="#"
+            class="hover:text-green-700 dark:hover:text-green-400 transition"
+            >Careers</a
+          >
+          <a
+            href="#"
+            class="hover:text-green-700 dark:hover:text-green-400 transition"
+            >Investors</a
+          >
+          <a
+            href="#"
+            class="hover:text-green-700 dark:hover:text-green-400 transition"
+            >Contact Us</a
+          >
+        </div>
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 gap-10 text-center md:text-left mb-12">
+          <div>
+            <h3
+              class="text-xl font-semibold text-green-800 dark:text-green-400 mb-3">
+              Canada
+            </h3>
+            <p class="text-gray-700 dark:text-gray-300">
+              <strong>Address:</strong> #210, 9639 137A Street, Surrey,
+              Vancouver, BC - V3T 0M1, Canada.
+            </p>
+            <p class="text-gray-700 dark:text-gray-300">
+              <strong>Email:</strong>
+              <a
+                href="mailto:canada@adroitoverseas.com"
+                class="text-green-700 dark:text-green-400 hover:underline"
+                >canada@adroitoverseas.com</a
+              >
+            </p>
+            <p class="text-gray-700 dark:text-gray-300">
+              <strong>Tel:</strong> +1 (604) 930-4855
+            </p>
+            <p class="text-gray-700 dark:text-gray-300">
+              <strong>Fax:</strong> +1 (604) 909-4855
+            </p>
+          </div>
+          <div>
+            <h3
+              class="text-xl font-semibold text-green-800 dark:text-green-400 mb-3">
+              Singapore
+            </h3>
+            <p class="text-gray-700 dark:text-gray-300">
+              <strong>Address:</strong> 10 Anson Road, 18-17 International
+              Plaza, Singapore 079903, Singapore.
+            </p>
+            <p class="text-gray-700 dark:text-gray-300">
+              <strong>Email:</strong>
+              <a
+                href="mailto:singapore@adroitoverseas.com"
+                class="text-green-700 dark:text-green-400 hover:underline"
+                >singapore@adroitoverseas.com</a
+              >
+            </p>
+            <p class="text-gray-700 dark:text-gray-300">
+              <strong>Tel:</strong> +65 6224 2436
+            </p>
+            <p class="text-gray-700 dark:text-gray-300">
+              <strong>Fax:</strong> +65 6224-2540
+            </p>
+          </div>
+        </div>
+        <div
+          class="flex flex-col md:flex-row items-center justify-between gap-6 border-t border-gray-300 dark:border-gray-700 pt-6">
+          <img src="images/logo.svg" alt="Adroit Logo" class="h-10" />
+          <div class="flex space-x-5">
+            <a
+              href="#"
+              class="text-gray-600 dark:text-gray-300 hover:text-green-700 dark:hover:text-green-400 transition"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a
+              href="#"
+              class="text-gray-600 dark:text-gray-300 hover:text-green-700 dark:hover:text-green-400 transition"
+              ><i class="fab fa-twitter"></i
+            ></a>
+            <a
+              href="#"
+              class="text-gray-600 dark:text-gray-300 hover:text-green-700 dark:hover:text-green-400 transition"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+          </div>
+          <p class="text-gray-600 dark:text-gray-400 text-sm">
+            © 2023 Adroit Overseas. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+    <script>
+      const themeToggle = document.getElementById("themeToggle");
+      const themeIcon = document.getElementById("themeIcon");
+      const html = document.documentElement;
+
+      themeToggle.addEventListener("click", () => {
+        html.classList.toggle("dark");
+        if (html.classList.contains("dark")) {
+          themeIcon.classList.replace("fa-moon", "fa-sun");
+        } else {
+          themeIcon.classList.replace("fa-sun", "fa-moon");
+        }
+      });
+
+      const slideshow = document.getElementById("slideshow");
+      const images = [
+        "images/background1.png",
+        "images/background2.png",
+        "images/background3.png",
+        "images/background4.png",
+      ];
+      let index = 0;
+      function changeBackground() {
+        slideshow.style.backgroundImage = `url(${images[index]})`;
+        index = (index + 1) % images.length;
+      }
+      setInterval(changeBackground, 5000);
+      changeBackground();
+    </script>
+  </body>
+</html>
